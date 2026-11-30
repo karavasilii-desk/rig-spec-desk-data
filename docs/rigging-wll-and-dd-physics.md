@@ -1,0 +1,9 @@
+# Rigging working load limits and D/d
+
+**Working load limit (WLL)** is a manufacturer's stated operating limit for a component in the specified configuration. **Minimum breaking strength (MBS)** describes a different rating. Use the component's stated WLL for its loading direction, geometry, and use. For example, WARN lists 7,200 lb working capacity alongside 36,000 lb MBS for its 102559 soft shackle. That 5:1 relationship belongs to that product. [WARN 102559](https://www.warn.com/products/spydura-nightline-soft-shackle-1-2-in-12-7mm-102559) · [Rigging gear ratings](../data/rigging-gear-wll.csv)
+
+**D/d** compares the diameter of the loaded bearing surface, D, to the rope diameter, d. Samson's general guidance calls for at least 3:1 when rope bends more than 10 degrees, and at least 2:1 at the bearing surface for a finished eye. For 3/8 in rope these ratios give 1 1/8 in and 3/4 in, respectively. Samson separately recommends a sheave groove at least 10% wider than the rope. Use the instructions of the specific rope and hardware. Factor 55's 00260 ring lists a 5/16–1/2 in synthetic rope range and describes typical friction losses of 10–20% depending on load. [Samson guidance](https://www.samsonrope.com/warning-statement) · [Factor 55 00260](https://www.factor55.com/products/rope-retention-pulley-00260)
+
+For two static rope legs with equal tension T and an included angle theta, the resultant at the block attachment is 2T cos(theta/2). Near-parallel legs give nearly twice the tension in one leg. This is a static comparison. Friction can make the leg tensions unequal. Check each component's attachment, rating, and loading direction, and follow the applicable equipment instructions. [Crosby snatch block guide](https://www.thecrosbygroup.com/wp-content/uploads/2019/07/9999362_Snatch_Blocks_web.pdf)
+
+Read the [Rig Spec Desk WLL, MBS, and D/d guide](https://rigspecdesk.com/guides/winch-rigging-wll-mbs-and-dd-ratio/).
